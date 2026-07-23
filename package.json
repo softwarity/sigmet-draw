@@ -3,7 +3,7 @@
   "version": "2.1.0",
   "description": "Draw SIGMET/AIRMET geometries on any map (grafts onto MapLibre, OpenLayers or Leaflet, Terra-Draw-style) and (de)serialize them to/from ICAO TAC.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/softwarity/sigmet-draw.git"

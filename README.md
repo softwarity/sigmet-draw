@@ -328,3 +328,7 @@ cd demo && npx ng serve  # dev server
 
 - WMO-No.49 Vol II, Appendix 6 — SIGMET/AIRMET templates & examples (A6-1/2/3).
 - ICAO Annex 3 / PANS-ABC (Doc 8400) for abbreviations.
+
+## License
+
+PolyForm Noncommercial 1.0.0 — see [LICENSE](LICENSE). Free for noncommercial use; commercial use requires a license from Softwarity — contact [francois@hhdev.fr](mailto:francois@hhdev.fr).
