@@ -8,6 +8,7 @@ import {
   OnDestroy,
   signal,
   viewChild,
+  ChangeDetectionStrategy
 } from "@angular/core";
 import { DomSanitizer, SafeHtml } from "@angular/platform-browser";
 import { registerInteractiveCode } from "@softwarity/interactive-code";
@@ -104,6 +105,7 @@ function bboxCenter(fir: FirInput): [number, number] {
   imports: [],
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
   templateUrl: "./showcase.component.html",
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: "./showcase.component.scss",
 })
 export class ShowcaseComponent implements AfterViewInit, OnDestroy {
