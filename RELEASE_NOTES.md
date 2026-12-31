@@ -2,6 +2,19 @@
 
 ## NEXT RELEASE
 
+### Licensing
+
+- **Relicensed under PolyForm Noncommercial 1.0.0** - the project was under MIT until 2.1.0. It stays free for noncommercial use; commercial use now requires a license from Softwarity, see the README. Versions already published keep their MIT license.
+
+### Fixes (inherited from the adapter)
+
+`@softwarity/draw-adapter` goes from `^0.5.0` to `^0.7.6`:
+
+- **Leaflet, dragging**: a fast drag, or one that leaves the map for a moment, is no longer dropped.
+- **Leaflet, picking**: a shape is picked within about 5 px, as on MapLibre and OpenLayers, and a shape just drawn stays selected.
+- **Leaflet, double-click**: no more error when a double-click lands on a shape.
+- **Toolbar**: in a flyout, the first entry is always the one next to its trigger, whichever way it opens.
+
 ### Security
 
 - **Published without a stored token** - the package now reaches npm through trusted publishing: npm accepts it only from this repository's release job, once approved, with its provenance. Nothing changes in how it is used.
